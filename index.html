@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jenkins + Minikube Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f0f0f0;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #333;
+        }
+        .info {
+            text-align: left;
+            margin: 20px 0;
+            padding: 15px;
+            background: #e8f4f8;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Jenkins + Minikube Deployment</h1>
+        <p>Successfully deployed using Jenkins Pipeline!</p>
+        
+        <div class="info">
+            <h3>Deployment Info:</h3>
+            <ul>
+                <li><strong>Application:</strong> Simple Web App</li>
+                <li><strong>Deployed by:</strong> Jenkins Pipeline</li>
+                <li><strong>Target:</strong> Minikube Cluster</li>
+                <li><strong>Timestamp:</strong> <span id="timestamp"></span></li>
+                <li><strong>Build Number:</strong> ${BUILD_NUMBER}</li>
+            </ul>
+        </div>
+        
+        <p>This demonstrates a complete CI/CD pipeline from GitHub to Kubernetes.</p>
+    </div>
+
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>
